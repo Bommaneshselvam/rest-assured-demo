@@ -1,0 +1,15 @@
+models\Tag.class
+tests\GetMethodDemoTest.class
+models\Pet.class
+tests\PetStoreDemoTest.class
+tests\PetAPITests.class
+models\Category.class
+utils\TestDataGenerator.class
+tests\FinalPetStoreAPITest.class
+tests\FinalPostPutDemo.class
+tests\BasicPetTest.class
+tests\CompletePetCRUDTest.class
+clients\PetClient.class
+tests\TestBase.class
+tests\SuccessfulAPITest.class
+tests\FreshPetTest.class

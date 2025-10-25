@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="PetStore API Test Suite">
+    <test name="Pet CRUD Tests">
+        <classes>
+            <class name="tests.PetAPITests"/>
+        </classes>
+    </test>
+</suite>

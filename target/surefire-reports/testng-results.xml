@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="16" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-25T10:11:39 IST" name="Surefire suite" finished-at="2025-10-25T10:12:46 IST" duration-ms="66698">
+    <groups>
+    </groups>
+    <test started-at="2025-10-25T10:11:39 IST" name="Surefire test" finished-at="2025-10-25T10:12:46 IST" duration-ms="66698">
+      <class name="tests.FreshPetTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FreshPetTest@17776a8]" started-at="2025-10-25T10:12:13 IST" name="setup" finished-at="2025-10-25T10:12:13 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testFreshPetLifecycle()[pri:0, instance:tests.FreshPetTest@17776a8]" started-at="2025-10-25T10:12:13 IST" name="testFreshPetLifecycle" finished-at="2025-10-25T10:12:18 IST" duration-ms="5203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFreshPetLifecycle -->
+      </class> <!-- tests.FreshPetTest -->
+      <class name="tests.FinalPetStoreAPITest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FinalPetStoreAPITest@12028586]" started-at="2025-10-25T10:11:57 IST" name="setup" finished-at="2025-10-25T10:11:57 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testAllMethodsTogether()[pri:0, instance:tests.FinalPetStoreAPITest@12028586]" started-at="2025-10-25T10:11:57 IST" name="testAllMethodsTogether" finished-at="2025-10-25T10:12:02 IST" duration-ms="4084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAllMethodsTogether -->
+        <test-method signature="testGetMethod()[pri:0, instance:tests.FinalPetStoreAPITest@12028586]" started-at="2025-10-25T10:12:02 IST" name="testGetMethod" finished-at="2025-10-25T10:12:06 IST" duration-ms="4395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetMethod -->
+        <test-method signature="testGetWithDifferentStatuses()[pri:0, instance:tests.FinalPetStoreAPITest@12028586]" started-at="2025-10-25T10:12:06 IST" name="testGetWithDifferentStatuses" finished-at="2025-10-25T10:12:10 IST" duration-ms="4243" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetWithDifferentStatuses -->
+        <test-method signature="testPostMethod()[pri:0, instance:tests.FinalPetStoreAPITest@12028586]" started-at="2025-10-25T10:12:10 IST" name="testPostMethod" finished-at="2025-10-25T10:12:12 IST" duration-ms="1339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostMethod -->
+        <test-method signature="testPutMethod()[pri:0, instance:tests.FinalPetStoreAPITest@12028586]" started-at="2025-10-25T10:12:12 IST" name="testPutMethod" finished-at="2025-10-25T10:12:13 IST" duration-ms="1397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPutMethod -->
+      </class> <!-- tests.FinalPetStoreAPITest -->
+      <class name="tests.GetMethodDemoTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.GetMethodDemoTest@69a10787]" started-at="2025-10-25T10:12:18 IST" name="setup" finished-at="2025-10-25T10:12:18 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="demonstrateGetMethodVariations()[pri:0, instance:tests.GetMethodDemoTest@69a10787]" started-at="2025-10-25T10:12:18 IST" name="demonstrateGetMethodVariations" finished-at="2025-10-25T10:12:27 IST" duration-ms="8674" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- demonstrateGetMethodVariations -->
+      </class> <!-- tests.GetMethodDemoTest -->
+      <class name="tests.SuccessfulAPITest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SuccessfulAPITest@76329302]" started-at="2025-10-25T10:12:40 IST" name="setup" finished-at="2025-10-25T10:12:40 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="demonstrateAllMethodsWorking()[pri:0, instance:tests.SuccessfulAPITest@76329302]" started-at="2025-10-25T10:12:40 IST" name="demonstrateAllMethodsWorking" finished-at="2025-10-25T10:12:46 IST" duration-ms="6184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- demonstrateAllMethodsWorking -->
+      </class> <!-- tests.SuccessfulAPITest -->
+      <class name="tests.PetAPITests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.PetAPITests@7fad8c79]" started-at="2025-10-25T10:12:27 IST" name="setup" finished-at="2025-10-25T10:12:27 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:tests.PetAPITests@7fad8c79]" started-at="2025-10-25T10:12:27 IST" name="setupTest" finished-at="2025-10-25T10:12:27 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="testPostMethod()[pri:1, instance:tests.PetAPITests@7fad8c79]" started-at="2025-10-25T10:12:27 IST" name="testPostMethod" finished-at="2025-10-25T10:12:28 IST" duration-ms="1349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostMethod -->
+        <test-method signature="testGetAfterPost()[pri:2, instance:tests.PetAPITests@7fad8c79]" started-at="2025-10-25T10:12:28 IST" name="testGetAfterPost" finished-at="2025-10-25T10:12:30 IST" duration-ms="1338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAfterPost -->
+        <test-method signature="testPutMethod()[pri:3, instance:tests.PetAPITests@7fad8c79]" started-at="2025-10-25T10:12:30 IST" name="testPutMethod" finished-at="2025-10-25T10:12:31 IST" duration-ms="1447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPutMethod -->
+        <test-method signature="testGetAfterPut()[pri:4, instance:tests.PetAPITests@7fad8c79]" started-at="2025-10-25T10:12:31 IST" name="testGetAfterPut" finished-at="2025-10-25T10:12:32 IST" duration-ms="1442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAfterPut -->
+        <test-method signature="testGetMethodSeparately()[pri:5, instance:tests.PetAPITests@7fad8c79]" started-at="2025-10-25T10:12:32 IST" name="testGetMethodSeparately" finished-at="2025-10-25T10:12:36 IST" duration-ms="3133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetMethodSeparately -->
+      </class> <!-- tests.PetAPITests -->
+      <class name="tests.PetStoreDemoTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.PetStoreDemoTest@71a794e5]" started-at="2025-10-25T10:12:36 IST" name="setup" finished-at="2025-10-25T10:12:36 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="demoPostAndPutMethods()[pri:0, instance:tests.PetStoreDemoTest@71a794e5]" started-at="2025-10-25T10:12:36 IST" name="demoPostAndPutMethods" finished-at="2025-10-25T10:12:40 IST" duration-ms="4196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- demoPostAndPutMethods -->
+      </class> <!-- tests.PetStoreDemoTest -->
+      <class name="tests.CompletePetCRUDTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CompletePetCRUDTest@49c43f4e]" started-at="2025-10-25T10:11:48 IST" name="setup" finished-at="2025-10-25T10:11:48 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCompleteCRUDOperations()[pri:0, instance:tests.CompletePetCRUDTest@49c43f4e]" started-at="2025-10-25T10:11:48 IST" name="testCompleteCRUDOperations" finished-at="2025-10-25T10:11:57 IST" duration-ms="9589" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCompleteCRUDOperations -->
+      </class> <!-- tests.CompletePetCRUDTest -->
+      <class name="tests.BasicPetTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.BasicPetTest@517cd4b]" started-at="2025-10-25T10:11:39 IST" name="setup" finished-at="2025-10-25T10:11:40 IST" duration-ms="826" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testBasicPetOperations()[pri:0, instance:tests.BasicPetTest@517cd4b]" started-at="2025-10-25T10:11:40 IST" name="testBasicPetOperations" finished-at="2025-10-25T10:11:48 IST" duration-ms="7770" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBasicPetOperations -->
+      </class> <!-- tests.BasicPetTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

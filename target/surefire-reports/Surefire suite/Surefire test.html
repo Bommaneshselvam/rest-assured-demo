@@ -1,0 +1,159 @@
+<html>
+<head>
+<title>TestNG:  Surefire test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Surefire test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>16/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Oct 25 10:11:39 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>66 seconds (66698 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.PetAPITests.testGetAfterPost()'><b>testGetAfterPost</b><br>Test class: tests.PetAPITests</td>
+<td></td>
+<td>1</td>
+<td>tests.PetAPITests@7fad8c79</td></tr>
+<tr>
+<td title='tests.BasicPetTest.testBasicPetOperations()'><b>testBasicPetOperations</b><br>Test class: tests.BasicPetTest</td>
+<td></td>
+<td>7</td>
+<td>tests.BasicPetTest@517cd4b</td></tr>
+<tr>
+<td title='tests.PetStoreDemoTest.demoPostAndPutMethods()'><b>demoPostAndPutMethods</b><br>Test class: tests.PetStoreDemoTest</td>
+<td></td>
+<td>4</td>
+<td>tests.PetStoreDemoTest@71a794e5</td></tr>
+<tr>
+<td title='tests.FinalPetStoreAPITest.testPutMethod()'><b>testPutMethod</b><br>Test class: tests.FinalPetStoreAPITest</td>
+<td></td>
+<td>1</td>
+<td>tests.FinalPetStoreAPITest@12028586</td></tr>
+<tr>
+<td title='tests.FinalPetStoreAPITest.testPostMethod()'><b>testPostMethod</b><br>Test class: tests.FinalPetStoreAPITest</td>
+<td></td>
+<td>1</td>
+<td>tests.FinalPetStoreAPITest@12028586</td></tr>
+<tr>
+<td title='tests.CompletePetCRUDTest.testCompleteCRUDOperations()'><b>testCompleteCRUDOperations</b><br>Test class: tests.CompletePetCRUDTest</td>
+<td></td>
+<td>9</td>
+<td>tests.CompletePetCRUDTest@49c43f4e</td></tr>
+<tr>
+<td title='tests.FreshPetTest.testFreshPetLifecycle()'><b>testFreshPetLifecycle</b><br>Test class: tests.FreshPetTest</td>
+<td></td>
+<td>5</td>
+<td>tests.FreshPetTest@17776a8</td></tr>
+<tr>
+<td title='tests.FinalPetStoreAPITest.testAllMethodsTogether()'><b>testAllMethodsTogether</b><br>Test class: tests.FinalPetStoreAPITest</td>
+<td></td>
+<td>4</td>
+<td>tests.FinalPetStoreAPITest@12028586</td></tr>
+<tr>
+<td title='tests.PetAPITests.testPostMethod()'><b>testPostMethod</b><br>Test class: tests.PetAPITests</td>
+<td></td>
+<td>1</td>
+<td>tests.PetAPITests@7fad8c79</td></tr>
+<tr>
+<td title='tests.PetAPITests.testGetAfterPut()'><b>testGetAfterPut</b><br>Test class: tests.PetAPITests</td>
+<td></td>
+<td>1</td>
+<td>tests.PetAPITests@7fad8c79</td></tr>
+<tr>
+<td title='tests.PetAPITests.testGetMethodSeparately()'><b>testGetMethodSeparately</b><br>Test class: tests.PetAPITests</td>
+<td></td>
+<td>3</td>
+<td>tests.PetAPITests@7fad8c79</td></tr>
+<tr>
+<td title='tests.FinalPetStoreAPITest.testGetWithDifferentStatuses()'><b>testGetWithDifferentStatuses</b><br>Test class: tests.FinalPetStoreAPITest</td>
+<td></td>
+<td>4</td>
+<td>tests.FinalPetStoreAPITest@12028586</td></tr>
+<tr>
+<td title='tests.SuccessfulAPITest.demonstrateAllMethodsWorking()'><b>demonstrateAllMethodsWorking</b><br>Test class: tests.SuccessfulAPITest</td>
+<td></td>
+<td>6</td>
+<td>tests.SuccessfulAPITest@76329302</td></tr>
+<tr>
+<td title='tests.GetMethodDemoTest.demonstrateGetMethodVariations()'><b>demonstrateGetMethodVariations</b><br>Test class: tests.GetMethodDemoTest</td>
+<td></td>
+<td>8</td>
+<td>tests.GetMethodDemoTest@69a10787</td></tr>
+<tr>
+<td title='tests.PetAPITests.testPutMethod()'><b>testPutMethod</b><br>Test class: tests.PetAPITests</td>
+<td></td>
+<td>1</td>
+<td>tests.PetAPITests@7fad8c79</td></tr>
+<tr>
+<td title='tests.FinalPetStoreAPITest.testGetMethod()'><b>testGetMethod</b><br>Test class: tests.FinalPetStoreAPITest</td>
+<td></td>
+<td>4</td>
+<td>tests.FinalPetStoreAPITest@12028586</td></tr>
+</table><p>
+</body>
+</html>
